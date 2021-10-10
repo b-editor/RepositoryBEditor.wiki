@@ -63,7 +63,7 @@ POST /api/signup
 {
     "email": "メールアドレス",
     "password": "パスワード",
-    "displayname": "表示名",
+    "name": "表示名",
     "developer": "アカウントの権限(2:通常ユーザ,3:デベロッパ)"
 }
 ```
@@ -106,7 +106,7 @@ Authorization: Token アクセストークン
 {
     "email": "メールアドレス",
     "password": "パスワード",
-    "displayname": "表示名"
+    "name": "表示名"
 }
 ```
 
